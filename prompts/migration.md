@@ -1,4 +1,6 @@
-# Prompt de migration
+# Prompt de migration complète (JetBrains et VS Code)
+
+> **JetBrains seul, ou instructions déjà en place ?** Utilisez plutôt le [prompt skills et hooks](skills-et-hooks.md) : `CLAUDE.md` n'a pas à être converti.
 
 À coller dans Copilot, en **mode agent**, sur une branche dédiée. Relisez chaque diff avant de valider.
 

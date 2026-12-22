@@ -12,13 +12,14 @@
 
 ## Instructions
 
-- [ ] `AGENTS.md` créé, court et sans secret ; `CLAUDE.md` réduit à `@AGENTS.md`
+- [ ] JetBrains seul : `CLAUDE.md` conservé tel quel
+- [ ] Avec VS Code : `AGENTS.md` créé, court et sans secret ; `CLAUDE.md` réduit à `@AGENTS.md`
 - [ ] Cases AGENTS.md et CLAUDE.md vérifiées dans JetBrains
 - [ ] Règles chargées une seule fois
 - [ ] Imports `@` remplacés
 - [ ] Noms d'outils et commandes propres à Claude Code retirés
 - [ ] Phrase témoin visible dans JetBrains
-- [ ] Phrase témoin visible dans VS Code
+- [ ] Phrase témoin visible dans VS Code, si vous l'utilisez
 - [ ] Phrase témoin retirée
 
 ## Skills et agents

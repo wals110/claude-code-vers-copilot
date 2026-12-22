@@ -20,7 +20,7 @@ La suite du guide s'adresse à ceux qui utilisent l'agent Copilot.
 
 | Claude Code | GitHub Copilot (JetBrains + VS Code) | Effort |
 |---|---|---|
-| `CLAUDE.md` | `AGENTS.md`, plus un `CLAUDE.md` d'une ligne : `@AGENTS.md` | Faible |
+| `CLAUDE.md` | JetBrains seul : **rien à faire**. Avec VS Code : `AGENTS.md`, plus un `CLAUDE.md` d'une ligne (`@AGENTS.md`) | Nul à faible |
 | `~/.claude/CLAUDE.md` | `~/.copilot/copilot-instructions.md` (VS Code) ; bouton **Global** des réglages Customizations (JetBrains) | Faible |
 | `.claude/rules/*.md` | `.github/instructions/*.instructions.md` | Faible |
 | `.claude/skills/` | `.claude/skills/` est reconnu ; `.github/skills/` est l'emplacement natif | Faible |
@@ -33,18 +33,35 @@ La suite du guide s'adresse à ceux qui utilisent l'agent Copilot.
 
 ## Démarrage rapide
 
-1. **Vérifiez si l'agent Claude est disponible** dans votre IDE : [mode d'emploi](docs/0-agent-claude.md).
-2. **Créez une branche** sur un projet pilote. Ne supprimez rien dans `.claude/` et gardez une copie de `CLAUDE.md`.
-3. **Faites l'inventaire** de l'existant (le script lit seulement, il ne modifie rien) :
-   ```bash
-   python outils/inventaire.py /chemin/vers/le/projet
-   ```
-4. **Migrez les instructions** : déplacez le contenu de `CLAUDE.md` dans `AGENTS.md` ([méthode](docs/1-instructions.md), [modèle](modeles/AGENTS.md)).
-5. **Migrez un seul skill**, puis testez-le dans les deux IDE.
-6. **Migrez les hooks en dernier**, un par un, avec un test qui doit bloquer et un test qui doit passer.
-7. **Validez** avec la [checklist](docs/5-checklist.md).
+Travaillez sur une **branche** d'un projet pilote et ne supprimez rien dans `.claude/`.
 
-Pour déléguer une partie du travail à Copilot, utilisez le [prompt de migration](prompts/migration.md) en mode agent.
+### Parcours A : JetBrains seul
+
+**`CLAUDE.md` est déjà lu : ne le convertissez pas et ne créez pas d'`AGENTS.md`.**
+
+1. Dans **Settings > Tools > GitHub Copilot > Customizations**, vérifiez que « Use CLAUDE.md file » est coché.
+2. Vérifiez qu'il est lu avec la [phrase témoin](docs/1-instructions.md#vérifier-que-le-fichier-est-lu).
+3. Donnez à Copilot le [prompt skills et hooks](prompts/skills-et-hooks.md), avec l'ouverture A.
+4. Migrez un skill, puis un hook, en testant chacun.
+5. Validez avec la [checklist](docs/5-checklist.md).
+
+### Parcours B : JetBrains et VS Code
+
+L'agent Copilot de VS Code ne lit pas `CLAUDE.md`. Il faut donc un fichier commun.
+
+1. Vérifiez si l'[agent Claude](docs/0-agent-claude.md) est disponible dans VS Code. Si oui, cette conversion est peut-être inutile.
+2. Déplacez le contenu de `CLAUDE.md` dans `AGENTS.md`, puis réduisez `CLAUDE.md` à `@AGENTS.md` ([méthode](docs/1-instructions.md), [modèle](modeles/AGENTS.md)).
+3. Vérifiez la phrase témoin dans les deux IDE.
+4. Donnez à Copilot le [prompt skills et hooks](prompts/skills-et-hooks.md), avec l'ouverture B.
+5. Validez avec la [checklist](docs/5-checklist.md).
+
+### Outils
+
+- **Inventaire local**, en lecture seule :
+  ```bash
+  python outils/inventaire.py /chemin/vers/le/projet
+  ```
+- **[Prompt de migration complète](prompts/migration.md)**, pour le parcours B, si vous préférez confier aussi les instructions à Copilot.
 
 ## Le guide
 
@@ -61,7 +78,7 @@ Pour déléguer une partie du travail à Copilot, utilisez le [prompt de migrati
 ```text
 docs/       le guide détaillé
 modeles/    fichiers à copier dans votre projet
-prompts/    prompt de migration à donner à Copilot
+prompts/    prompts à donner à Copilot
 outils/     script d'inventaire (Python standard, sans dépendance)
 tests/      tests du hook d'exemple
 ```

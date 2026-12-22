@@ -63,7 +63,7 @@ def inventorier(racine):
             if chemin.name == "CLAUDE.local.md":
                 destination = "à garder hors de Git (lu par JetBrains)"
             else:
-                destination = "AGENTS.md (CLAUDE.md devient : @AGENTS.md)"
+                destination = "JetBrains seul : à garder ; avec VS Code : AGENTS.md"
             ajouter(chemin, destination, note)
 
     for chemin in fichiers(claude / "rules", "**/*.md"):
