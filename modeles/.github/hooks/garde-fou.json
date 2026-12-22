@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 .github/hooks/garde_fou.py",
+        "powershell": "python .github/hooks/garde_fou.py",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}
