@@ -22,6 +22,12 @@ Pages consultées le 22 décembre 2026. Certaines ont été lues dans une copie 
 - [Hooks](https://code.visualstudio.com/docs/agent-customization/hooks)
 - [Migration vers le harnais Copilot](https://code.visualstudio.com/docs/agent-customization/migrate-customizations)
 
+## draw.io
+
+- [Format des fichiers](https://www.drawio.com/docs/reference/file-format/)
+- [Générer et valider des diagrammes avec une IA](https://www.drawio.com/docs/reference/diagram-generation/)
+- [Intégrations JetBrains et VS Code](https://www.drawio.com/docs/integrations/third-party/)
+
 ## Comparatif tiers
 
 - [AI Harness Engineering Compatibility Matrix](https://codylindley.github.io/ai-harness-engineering-compatibility-matrix/) (novembre 2026)

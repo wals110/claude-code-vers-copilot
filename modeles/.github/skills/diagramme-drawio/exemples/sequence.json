@@ -1,0 +1,19 @@
+{
+  "titre": "Appel d'une API protégée",
+  "type": "sequence",
+  "noeuds": [
+    { "id": "client", "label": "Client", "type": "utilisateur" },
+    { "id": "auth", "label": "Serveur d'authentification", "type": "externe" },
+    { "id": "api", "label": "API", "type": "service" },
+    { "id": "base", "label": "Base de données", "type": "donnees" }
+  ],
+  "liens": [
+    { "de": "client", "vers": "auth", "label": "demande un jeton" },
+    { "de": "auth", "vers": "client", "label": "jeton d'accès", "pointille": true },
+    { "de": "client", "vers": "api", "label": "requête avec jeton" },
+    { "de": "api", "vers": "api", "label": "vérifie le jeton" },
+    { "de": "api", "vers": "base", "label": "lit les données" },
+    { "de": "base", "vers": "api", "label": "résultat", "pointille": true },
+    { "de": "api", "vers": "client", "label": "réponse JSON", "pointille": true }
+  ]
+}

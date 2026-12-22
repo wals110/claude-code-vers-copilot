@@ -1,0 +1,22 @@
+{
+  "titre": "Validation d'une modification",
+  "type": "flux",
+  "direction": "TB",
+  "noeuds": [
+    { "id": "branche", "label": "Créer une branche", "type": "utilisateur" },
+    { "id": "coder", "label": "Modifier le code", "type": "service" },
+    { "id": "tests", "label": "Tests réussis ?", "type": "decision" },
+    { "id": "revue", "label": "Revue acceptée ?", "type": "decision" },
+    { "id": "alerte", "label": "Analyser l'échec", "type": "alerte" },
+    { "id": "fusion", "label": "Fusionner", "type": "resultat" }
+  ],
+  "liens": [
+    { "de": "branche", "vers": "coder" },
+    { "de": "coder", "vers": "tests" },
+    { "de": "tests", "vers": "revue", "label": "oui" },
+    { "de": "tests", "vers": "alerte", "label": "non" },
+    { "de": "alerte", "vers": "coder", "label": "corriger" },
+    { "de": "revue", "vers": "fusion", "label": "oui" },
+    { "de": "revue", "vers": "coder", "label": "non", "pointille": true }
+  ]
+}

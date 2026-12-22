@@ -63,6 +63,15 @@ L'agent Copilot de VS Code ne lit pas `CLAUDE.md`. Il faut donc un fichier commu
   ```
 - **[Prompt de migration complète](prompts/migration.md)**, pour le parcours B, si vous préférez confier aussi les instructions à Copilot.
 
+## Bonus : un skill draw.io pour Copilot
+
+![Exemple de diagramme](modeles/.github/skills/diagramme-drawio/exemples/architecture.drawio.svg)
+
+Demandez un schéma à Copilot et obtenez un fichier modifiable dans draw.io : architecture, processus ou séquence d'appels. Sans installation ni accès réseau.
+
+- [Installer le skill et prompt de mise en place](prompts/skill-drawio.md)
+- [Contenu du skill](modeles/.github/skills/diagramme-drawio/SKILL.md)
+
 ## Le guide
 
 0. [Avant de migrer : l'agent Claude est-il disponible ?](docs/0-agent-claude.md)
@@ -80,7 +89,7 @@ docs/       le guide détaillé
 modeles/    fichiers à copier dans votre projet
 prompts/    prompts à donner à Copilot
 outils/     script d'inventaire (Python standard, sans dépendance)
-tests/      tests du hook d'exemple
+tests/      tests du hook et du skill draw.io
 ```
 
 Les modèles sont rangés dans `modeles/` : ils n'ont aucun effet sur votre projet tant que vous ne les y copiez pas.

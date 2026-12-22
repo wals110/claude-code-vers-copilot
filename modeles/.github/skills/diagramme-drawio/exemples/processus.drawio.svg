@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="525" height="822" viewBox="0 0 525 822" font-family="Helvetica, Arial, sans-serif" content="&lt;mxfile host=&quot;drawio.py&quot;&gt;
+  &lt;diagram id=&quot;page-1&quot; name=&quot;Validation d&#x27;une modification&quot;&gt;
+    &lt;mxGraphModel dx=&quot;1000&quot; dy=&quot;700&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;0&quot; pageScale=&quot;1&quot; pageWidth=&quot;525&quot; pageHeight=&quot;822&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;
+      &lt;root&gt;
+        &lt;mxCell id=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;1&quot; parent=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;titre&quot; value=&quot;Validation d&#x27;une modification&quot; style=&quot;text;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;40&quot; y=&quot;26&quot; width=&quot;294.8402&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;n-branche&quot; value=&quot;&amp;lt;b&amp;gt;Créer une branche&amp;lt;/b&amp;gt;&quot; style=&quot;rounded=1;arcSize=50;fillColor=#FBE4F1;strokeColor=#C2569B;strokeWidth=1.5;fontSize=13;html=1;fontFamily=Helvetica;fontColor=#2E2440;whiteSpace=wrap;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;171.81&quot; y=&quot;76&quot; width=&quot;160&quot; height=&quot;60&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;n-coder&quot; value=&quot;&amp;lt;b&amp;gt;Modifier le code&amp;lt;/b&amp;gt;&quot; style=&quot;rounded=1;arcSize=12;fillColor=#EDE4FA;strokeColor=#7E57C2;strokeWidth=1.5;fontSize=13;html=1;fontFamily=Helvetica;fontColor=#2E2440;whiteSpace=wrap;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;176.81&quot; y=&quot;216&quot; width=&quot;150&quot; height=&quot;60&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;n-tests&quot; value=&quot;&amp;lt;b&amp;gt;Tests réussis ?&amp;lt;/b&amp;gt;&quot; style=&quot;rhombus;fillColor=#FFF1D6;strokeColor=#C98A1B;strokeWidth=1.5;fontSize=13;html=1;fontFamily=Helvetica;fontColor=#2E2440;whiteSpace=wrap;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;156.81&quot; y=&quot;340&quot; width=&quot;190&quot; height=&quot;90&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;n-revue&quot; value=&quot;&amp;lt;b&amp;gt;Revue&amp;lt;br&amp;gt;acceptée ?&amp;lt;/b&amp;gt;&quot; style=&quot;rhombus;fillColor=#FFF1D6;strokeColor=#C98A1B;strokeWidth=1.5;fontSize=13;html=1;fontFamily=Helvetica;fontColor=#2E2440;whiteSpace=wrap;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;84.81&quot; y=&quot;524&quot; width=&quot;140&quot; height=&quot;90&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;n-alerte&quot; value=&quot;&amp;lt;b&amp;gt;Analyser l&#x27;échec&amp;lt;/b&amp;gt;&quot; style=&quot;rounded=1;arcSize=12;fillColor=#FCE1E1;strokeColor=#C74646;strokeWidth=1.5;fontSize=13;html=1;fontFamily=Helvetica;fontColor=#2E2440;whiteSpace=wrap;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;268.81&quot; y=&quot;539&quot; width=&quot;150&quot; height=&quot;60&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;n-fusion&quot; value=&quot;&amp;lt;b&amp;gt;Fusionner&amp;lt;/b&amp;gt;&quot; style=&quot;rounded=1;arcSize=50;fillColor=#DFF3E6;strokeColor=#3F9464;strokeWidth=1.5;fontSize=13;html=1;fontFamily=Helvetica;fontColor=#2E2440;whiteSpace=wrap;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;191.81&quot; y=&quot;722&quot; width=&quot;120&quot; height=&quot;60&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-1&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-branche&quot; target=&quot;n-coder&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-2&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-coder&quot; target=&quot;n-tests&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-3&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.3333;exitY=0.8333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-tests&quot; target=&quot;n-revue&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;220.1433&quot; y=&quot;477&quot; /&gt;
+              &lt;mxPoint x=&quot;154.81&quot; y=&quot;477&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e-3&quot; value=&quot;oui&quot; style=&quot;edgeLabel;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;l-3&quot;&gt;
+          &lt;mxGeometry x=&quot;0.7304&quot; y=&quot;0&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-4&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.6667;exitY=0.8333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-tests&quot; target=&quot;n-alerte&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;283.4767&quot; y=&quot;463&quot; /&gt;
+              &lt;mxPoint x=&quot;343.81&quot; y=&quot;463&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e-4&quot; value=&quot;non&quot; style=&quot;edgeLabel;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;l-4&quot;&gt;
+          &lt;mxGeometry x=&quot;0.5877&quot; y=&quot;0&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-5&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.66;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-alerte&quot; target=&quot;n-coder&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;343.81&quot; y=&quot;647&quot; /&gt;
+              &lt;mxPoint x=&quot;460.83&quot; y=&quot;647&quot; /&gt;
+              &lt;mxPoint x=&quot;460.83&quot; y=&quot;183&quot; /&gt;
+              &lt;mxPoint x=&quot;275.81&quot; y=&quot;183&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e-5&quot; value=&quot;corriger&quot; style=&quot;edgeLabel;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;l-5&quot;&gt;
+          &lt;mxGeometry x=&quot;-0.0626&quot; y=&quot;0&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-6&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.6667;exitY=0.8333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-revue&quot; target=&quot;n-fusion&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;178.1433&quot; y=&quot;661&quot; /&gt;
+              &lt;mxPoint x=&quot;251.81&quot; y=&quot;661&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e-6&quot; value=&quot;oui&quot; style=&quot;edgeLabel;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;l-6&quot;&gt;
+          &lt;mxGeometry x=&quot;0.6898&quot; y=&quot;0&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-7&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.3333;exitY=0.8333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.34;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-revue&quot; target=&quot;n-coder&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;131.4767&quot; y=&quot;675&quot; /&gt;
+              &lt;mxPoint x=&quot;53.405&quot; y=&quot;675&quot; /&gt;
+              &lt;mxPoint x=&quot;53.405&quot; y=&quot;169&quot; /&gt;
+              &lt;mxPoint x=&quot;227.81&quot; y=&quot;169&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e-7&quot; value=&quot;non&quot; style=&quot;edgeLabel;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;l-7&quot;&gt;
+          &lt;mxGeometry x=&quot;-0.0764&quot; y=&quot;0&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+      &lt;/root&gt;
+    &lt;/mxGraphModel&gt;
+  &lt;/diagram&gt;
+&lt;/mxfile&gt;
+">
+<rect width="525" height="822" fill="#FFFFFF"/>
+<text x="40" y="47" font-size="18" fill="#2E2440" text-anchor="start" font-weight="bold">Validation d&#x27;une modification</text>
+<rect x="171.81" y="76" width="160" height="60" rx="30" fill="#FBE4F1" stroke="#C2569B" stroke-width="1.5"/>
+<text x="251.81" y="110.5" font-size="13" fill="#2E2440" text-anchor="middle" font-weight="bold">Créer une branche</text>
+<rect x="176.81" y="216" width="150" height="60" rx="7" fill="#EDE4FA" stroke="#7E57C2" stroke-width="1.5"/>
+<text x="251.81" y="250.5" font-size="13" fill="#2E2440" text-anchor="middle" font-weight="bold">Modifier le code</text>
+<path d="M251.81 340L346.81 385L251.81 430L156.81 385Z" fill="#FFF1D6" stroke="#C98A1B" stroke-width="1.5"/>
+<text x="251.81" y="389.5" font-size="13" fill="#2E2440" text-anchor="middle" font-weight="bold">Tests réussis ?</text>
+<path d="M154.81 524L224.81 569L154.81 614L84.81 569Z" fill="#FFF1D6" stroke="#C98A1B" stroke-width="1.5"/>
+<text x="154.81" y="565" font-size="13" fill="#2E2440" text-anchor="middle" font-weight="bold">Revue</text>
+<text x="154.81" y="582" font-size="13" fill="#2E2440" text-anchor="middle" font-weight="bold">acceptée ?</text>
+<rect x="268.81" y="539" width="150" height="60" rx="7" fill="#FCE1E1" stroke="#C74646" stroke-width="1.5"/>
+<text x="343.81" y="573.5" font-size="13" fill="#2E2440" text-anchor="middle" font-weight="bold">Analyser l&#x27;échec</text>
+<rect x="191.81" y="722" width="120" height="60" rx="30" fill="#DFF3E6" stroke="#3F9464" stroke-width="1.5"/>
+<text x="251.81" y="756.5" font-size="13" fill="#2E2440" text-anchor="middle" font-weight="bold">Fusionner</text>
+<path d="M251.81 136L251.81 208" fill="none" stroke="#6B5B8A" stroke-width="1.5"/>
+<path d="M251.81 216L247.31 207L256.31 207Z" fill="#6B5B8A"/>
+<path d="M251.81 276L251.81 332" fill="none" stroke="#6B5B8A" stroke-width="1.5"/>
+<path d="M251.81 340L247.31 331L256.31 331Z" fill="#6B5B8A"/>
+<path d="M220.1433 415L220.1433 472Q220.1433 477 215.1433 477L159.81 477Q154.81 477 154.81 482L154.81 516" fill="none" stroke="#6B5B8A" stroke-width="1.5"/>
+<path d="M154.81 524L150.31 515L159.31 515Z" fill="#6B5B8A"/>
+<path d="M283.4767 415L283.4767 458Q283.4767 463 288.4767 463L338.81 463Q343.81 463 343.81 468L343.81 531" fill="none" stroke="#6B5B8A" stroke-width="1.5"/>
+<path d="M343.81 539L339.31 530L348.31 530Z" fill="#6B5B8A"/>
+<path d="M343.81 599L343.81 642Q343.81 647 348.81 647L455.83 647Q460.83 647 460.83 642L460.83 188Q460.83 183 455.83 183L280.81 183Q275.81 183 275.81 188L275.81 208" fill="none" stroke="#6B5B8A" stroke-width="1.5"/>
+<path d="M275.81 216L271.31 207L280.31 207Z" fill="#6B5B8A"/>
+<path d="M178.1433 599L178.1433 656Q178.1433 661 183.1433 661L246.81 661Q251.81 661 251.81 666L251.81 714" fill="none" stroke="#6B5B8A" stroke-width="1.5"/>
+<path d="M251.81 722L247.31 713L256.31 713Z" fill="#6B5B8A"/>
+<path d="M131.4767 599L131.4767 670Q131.4767 675 126.4767 675L58.405 675Q53.405 675 53.405 670L53.405 174Q53.405 169 58.405 169L222.81 169Q227.81 169 227.81 174L227.81 208" fill="none" stroke="#6B5B8A" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M227.81 216L223.31 207L232.31 207Z" fill="#6B5B8A"/>
+<rect x="144.67" y="493.5" width="20.28" height="14" fill="#FFFFFF"/>
+<text x="154.81" y="504.5" font-size="11" fill="#2E2440" text-anchor="middle">oui</text>
+<rect x="332.405" y="494" width="22.81" height="14" fill="#FFFFFF"/>
+<text x="343.81" y="505" font-size="11" fill="#2E2440" text-anchor="middle">non</text>
+<rect x="438.81" y="408" width="44.04" height="14" fill="#FFFFFF"/>
+<text x="460.83" y="419" font-size="11" fill="#2E2440" text-anchor="middle">corriger</text>
+<rect x="241.67" y="684.5" width="20.28" height="14" fill="#FFFFFF"/>
+<text x="251.81" y="695.5" font-size="11" fill="#2E2440" text-anchor="middle">oui</text>
+<rect x="42" y="415" width="22.81" height="14" fill="#FFFFFF"/>
+<text x="53.405" y="426" font-size="11" fill="#2E2440" text-anchor="middle">non</text>
+</svg>

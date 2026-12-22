@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="522" viewBox="0 0 770 522" font-family="Helvetica, Arial, sans-serif" content="&lt;mxfile host=&quot;drawio.py&quot;&gt;
+  &lt;diagram id=&quot;page-1&quot; name=&quot;Appel d&#x27;une API protégée&quot;&gt;
+    &lt;mxGraphModel dx=&quot;1000&quot; dy=&quot;700&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;0&quot; pageScale=&quot;1&quot; pageWidth=&quot;770&quot; pageHeight=&quot;522&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;
+      &lt;root&gt;
+        &lt;mxCell id=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;1&quot; parent=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;titre&quot; value=&quot;Appel d&#x27;une API protégée&quot; style=&quot;text;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;40&quot; y=&quot;26&quot; width=&quot;256.7054&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;n-client&quot; value=&quot;&amp;lt;b&amp;gt;Client&amp;lt;/b&amp;gt;&quot; style=&quot;shape=umlLifeline;perimeter=lifelinePerimeter;container=1;collapsible=0;recursiveResize=0;rounded=1;size=60;fillColor=#FBE4F1;strokeColor=#C2569B;strokeWidth=1.5;fontSize=13;html=1;fontFamily=Helvetica;fontColor=#2E2440;whiteSpace=wrap;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;40&quot; y=&quot;76&quot; width=&quot;120&quot; height=&quot;406&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;n-auth&quot; value=&quot;&amp;lt;b&amp;gt;Serveur&amp;lt;br&amp;gt;d&#x27;authentification&amp;lt;/b&amp;gt;&quot; style=&quot;shape=umlLifeline;perimeter=lifelinePerimeter;container=1;collapsible=0;recursiveResize=0;rounded=1;size=60;fillColor=#F4F2F7;strokeColor=#8B8499;strokeWidth=1.5;fontSize=13;html=1;fontFamily=Helvetica;fontColor=#2E2440;whiteSpace=wrap;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;210&quot; y=&quot;76&quot; width=&quot;150&quot; height=&quot;406&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;n-api&quot; value=&quot;&amp;lt;b&amp;gt;API&amp;lt;/b&amp;gt;&quot; style=&quot;shape=umlLifeline;perimeter=lifelinePerimeter;container=1;collapsible=0;recursiveResize=0;rounded=1;size=60;fillColor=#EDE4FA;strokeColor=#7E57C2;strokeWidth=1.5;fontSize=13;html=1;fontFamily=Helvetica;fontColor=#2E2440;whiteSpace=wrap;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;410&quot; y=&quot;76&quot; width=&quot;120&quot; height=&quot;406&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;n-base&quot; value=&quot;&amp;lt;b&amp;gt;Base de données&amp;lt;/b&amp;gt;&quot; style=&quot;shape=umlLifeline;perimeter=lifelinePerimeter;container=1;collapsible=0;recursiveResize=0;rounded=1;size=60;fillColor=#E1E6FB;strokeColor=#5468C4;strokeWidth=1.5;fontSize=13;html=1;fontFamily=Helvetica;fontColor=#2E2440;whiteSpace=wrap;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;580&quot; y=&quot;76&quot; width=&quot;150&quot; height=&quot;406&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-1&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.2759;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.2759;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-client&quot; target=&quot;n-auth&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e-1&quot; value=&quot;demande un jeton&quot; style=&quot;edgeLabel;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;l-1&quot;&gt;
+          &lt;mxGeometry x=&quot;0&quot; y=&quot;0&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-10&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-2&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.3744;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.3744;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-auth&quot; target=&quot;n-client&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e-2&quot; value=&quot;jeton d&#x27;accès&quot; style=&quot;edgeLabel;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;l-2&quot;&gt;
+          &lt;mxGeometry x=&quot;0&quot; y=&quot;0&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-10&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-3&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.4729;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.4729;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-client&quot; target=&quot;n-api&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e-3&quot; value=&quot;requête avec jeton&quot; style=&quot;edgeLabel;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;l-3&quot;&gt;
+          &lt;mxGeometry x=&quot;0&quot; y=&quot;0&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-10&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-4&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.5714;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.6256;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-api&quot; target=&quot;n-api&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;508&quot; y=&quot;308&quot; /&gt;
+              &lt;mxPoint x=&quot;508&quot; y=&quot;330&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e-4&quot; value=&quot;vérifie le jeton&quot; style=&quot;edgeLabel;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;l-4&quot;&gt;
+          &lt;mxGeometry x=&quot;0&quot; y=&quot;0&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;50.775&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-5&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.7241;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.7241;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-api&quot; target=&quot;n-base&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e-5&quot; value=&quot;lit les données&quot; style=&quot;edgeLabel;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;l-5&quot;&gt;
+          &lt;mxGeometry x=&quot;0&quot; y=&quot;0&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-10&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-6&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.8227;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.8227;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-base&quot; target=&quot;n-api&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e-6&quot; value=&quot;résultat&quot; style=&quot;edgeLabel;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;l-6&quot;&gt;
+          &lt;mxGeometry x=&quot;0&quot; y=&quot;0&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-10&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;l-7&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=10;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;strokeColor=#6B5B8A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.9212;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.9212;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;n-api&quot; target=&quot;n-client&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e-7&quot; value=&quot;réponse JSON&quot; style=&quot;edgeLabel;html=1;fontFamily=Helvetica;fontColor=#2E2440;fontSize=11;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;&quot; vertex=&quot;1&quot; connectable=&quot;0&quot; parent=&quot;l-7&quot;&gt;
+          &lt;mxGeometry x=&quot;0&quot; y=&quot;0&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-10&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+      &lt;/root&gt;
+    &lt;/mxGraphModel&gt;
+  &lt;/diagram&gt;
+&lt;/mxfile&gt;
+">
+<rect width="770" height="522" fill="#FFFFFF"/>
+<text x="40" y="47" font-size="18" fill="#2E2440" text-anchor="start" font-weight="bold">Appel d&#x27;une API protégée</text>
+<line x1="100" y1="136" x2="100" y2="482" stroke="#C2569B" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="40" y="76" width="120" height="60" rx="7" fill="#FBE4F1" stroke="#C2569B" stroke-width="1.5"/>
+<text x="100" y="110.5" font-size="13" fill="#2E2440" text-anchor="middle" font-weight="bold">Client</text>
+<line x1="285" y1="136" x2="285" y2="482" stroke="#8B8499" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="210" y="76" width="150" height="60" rx="7" fill="#F4F2F7" stroke="#8B8499" stroke-width="1.5"/>
+<text x="285" y="102" font-size="13" fill="#2E2440" text-anchor="middle" font-weight="bold">Serveur</text>
+<text x="285" y="119" font-size="13" fill="#2E2440" text-anchor="middle" font-weight="bold">d&#x27;authentification</text>
+<line x1="470" y1="136" x2="470" y2="482" stroke="#7E57C2" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="410" y="76" width="120" height="60" rx="7" fill="#EDE4FA" stroke="#7E57C2" stroke-width="1.5"/>
+<text x="470" y="110.5" font-size="13" fill="#2E2440" text-anchor="middle" font-weight="bold">API</text>
+<line x1="655" y1="136" x2="655" y2="482" stroke="#5468C4" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="580" y="76" width="150" height="60" rx="7" fill="#E1E6FB" stroke="#5468C4" stroke-width="1.5"/>
+<text x="655" y="110.5" font-size="13" fill="#2E2440" text-anchor="middle" font-weight="bold">Base de données</text>
+<path d="M100 188L277 188" fill="none" stroke="#6B5B8A" stroke-width="1.5"/>
+<path d="M285 188L276 192.5L276 183.5Z" fill="#6B5B8A"/>
+<path d="M285 228L108 228" fill="none" stroke="#6B5B8A" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M100 228L109 223.5L109 232.5Z" fill="#6B5B8A"/>
+<path d="M100 268L462 268" fill="none" stroke="#6B5B8A" stroke-width="1.5"/>
+<path d="M470 268L461 272.5L461 263.5Z" fill="#6B5B8A"/>
+<path d="M470 308L503 308Q508 308 508 313L508 325Q508 330 503 330L478 330" fill="none" stroke="#6B5B8A" stroke-width="1.5"/>
+<path d="M470 330L479 325.5L479 334.5Z" fill="#6B5B8A"/>
+<path d="M470 370L647 370" fill="none" stroke="#6B5B8A" stroke-width="1.5"/>
+<path d="M655 370L646 374.5L646 365.5Z" fill="#6B5B8A"/>
+<path d="M655 410L478 410" fill="none" stroke="#6B5B8A" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M470 410L479 405.5L479 414.5Z" fill="#6B5B8A"/>
+<path d="M470 450L108 450" fill="none" stroke="#6B5B8A" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M100 450L109 445.5L109 454.5Z" fill="#6B5B8A"/>
+<rect x="143.475" y="171" width="98.05" height="14" fill="#FFFFFF"/>
+<text x="192.5" y="182" font-size="11" fill="#2E2440" text-anchor="middle">demande un jeton</text>
+<rect x="154.805" y="211" width="75.39" height="14" fill="#FFFFFF"/>
+<text x="192.5" y="222" font-size="11" fill="#2E2440" text-anchor="middle">jeton d&#x27;accès</text>
+<rect x="234.16" y="251" width="101.68" height="14" fill="#FFFFFF"/>
+<text x="285" y="262" font-size="11" fill="#2E2440" text-anchor="middle">requête avec jeton</text>
+<rect x="518" y="312" width="81.55" height="14" fill="#FFFFFF"/>
+<text x="558.775" y="323" font-size="11" fill="#2E2440" text-anchor="middle">vérifie le jeton</text>
+<rect x="521.065" y="353" width="82.87" height="14" fill="#FFFFFF"/>
+<text x="562.5" y="364" font-size="11" fill="#2E2440" text-anchor="middle">lit les données</text>
+<rect x="540.48" y="393" width="44.04" height="14" fill="#FFFFFF"/>
+<text x="562.5" y="404" font-size="11" fill="#2E2440" text-anchor="middle">résultat</text>
+<rect x="244.61" y="433" width="80.78" height="14" fill="#FFFFFF"/>
+<text x="285" y="444" font-size="11" fill="#2E2440" text-anchor="middle">réponse JSON</text>
+</svg>

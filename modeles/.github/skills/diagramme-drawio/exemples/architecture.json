@@ -1,0 +1,28 @@
+{
+  "titre": "Assistant documentaire avec recherche",
+  "type": "flux",
+  "direction": "LR",
+  "theme": "mauve",
+  "groupes": [
+    { "id": "app", "label": "Application" },
+    { "id": "donnees", "label": "Données" }
+  ],
+  "noeuds": [
+    { "id": "user", "label": "Utilisateur", "type": "utilisateur" },
+    { "id": "web", "label": "Interface web", "type": "service", "groupe": "app" },
+    { "id": "api", "label": "API", "detail": "authentification, quotas", "type": "service", "groupe": "app" },
+    { "id": "orch", "label": "Orchestrateur", "detail": "construit le prompt", "type": "service", "groupe": "app" },
+    { "id": "llm", "label": "Modèle de langage", "type": "ia" },
+    { "id": "index", "label": "Index vectoriel", "type": "donnees", "groupe": "donnees" },
+    { "id": "docs", "label": "Documents sources", "type": "document", "groupe": "donnees" }
+  ],
+  "liens": [
+    { "de": "user", "vers": "web", "label": "pose une question" },
+    { "de": "web", "vers": "api", "label": "HTTPS" },
+    { "de": "api", "vers": "orch", "label": "transmet" },
+    { "de": "orch", "vers": "llm", "label": "prompt et extraits" },
+    { "de": "orch", "vers": "index", "label": "cherche" },
+    { "de": "docs", "vers": "index", "label": "indexation", "pointille": true },
+    { "de": "llm", "vers": "web", "label": "réponse", "pointille": true }
+  ]
+}

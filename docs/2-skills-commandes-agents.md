@@ -50,6 +50,8 @@ Ces éléments sont propres à Claude Code et ne figurent pas dans la référenc
 
 Utilisez des chemins relatifs au dossier du skill pour les scripts et les fichiers joints.
 
+Exemple complet, avec script et références : le [skill draw.io](../prompts/skill-drawio.md).
+
 ## Commandes → skills
 
 Faites de chaque `.claude/commands/*.md` un skill à lancement manuel.
