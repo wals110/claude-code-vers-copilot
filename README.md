@@ -10,6 +10,12 @@ Choisir un modèle Claude dans Copilot ne redonne pas Claude Code. Le **modèle*
 
 Bonne nouvelle : le contenu (règles, méthode, procédures) se garde. Ce sont surtout les emplacements et les hooks qui changent.
 
+## Commencez par là
+
+Copilot propose aussi un **agent Claude**, distinct des modèles Claude, qui lit `CLAUDE.md` et `.claude/`. S'il est autorisé chez vous, vous pouvez éviter une grande partie de la migration : [vérifiez-le d'abord](docs/0-agent-claude.md).
+
+La suite du guide s'adresse à ceux qui utilisent l'agent Copilot.
+
 ## Table de correspondance
 
 | Claude Code | GitHub Copilot (JetBrains + VS Code) | Effort |
@@ -27,20 +33,22 @@ Bonne nouvelle : le contenu (règles, méthode, procédures) se garde. Ce sont s
 
 ## Démarrage rapide
 
-1. **Créez une branche** sur un projet pilote. Ne supprimez rien dans `.claude/`.
-2. **Faites l'inventaire** de l'existant (le script lit seulement, il ne modifie rien) :
+1. **Vérifiez si l'agent Claude est disponible** dans votre IDE : [mode d'emploi](docs/0-agent-claude.md).
+2. **Créez une branche** sur un projet pilote. Ne supprimez rien dans `.claude/`.
+3. **Faites l'inventaire** de l'existant (le script lit seulement, il ne modifie rien) :
    ```bash
    python outils/inventaire.py /chemin/vers/le/projet
    ```
-3. **Migrez les instructions** : partez du [modèle](modeles/.github/copilot-instructions.md).
-4. **Migrez un seul skill**, puis testez-le dans les deux IDE.
-5. **Migrez les hooks en dernier**, un par un, avec un test qui doit bloquer et un test qui doit passer.
-6. **Validez** avec la [checklist](docs/5-checklist.md).
+4. **Migrez les instructions** : partez du [modèle](modeles/.github/copilot-instructions.md).
+5. **Migrez un seul skill**, puis testez-le dans les deux IDE.
+6. **Migrez les hooks en dernier**, un par un, avec un test qui doit bloquer et un test qui doit passer.
+7. **Validez** avec la [checklist](docs/5-checklist.md).
 
 Pour déléguer une partie du travail à Copilot, utilisez le [prompt de migration](prompts/migration.md) en mode agent.
 
 ## Le guide
 
+0. [Avant de migrer : l'agent Claude est-il disponible ?](docs/0-agent-claude.md)
 1. [Instructions : du `CLAUDE.md` à Copilot](docs/1-instructions.md)
 2. [Skills, commandes et sous-agents](docs/2-skills-commandes-agents.md)
 3. [Hooks et permissions](docs/3-hooks-permissions.md)

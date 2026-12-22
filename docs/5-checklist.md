@@ -4,6 +4,7 @@
 
 ## Préparation
 
+- [ ] Disponibilité de l'agent Claude vérifiée dans chaque IDE
 - [ ] Branche de migration créée, `.claude/` conservé
 - [ ] Inventaire généré avec `outils/inventaire.py`
 - [ ] Tâche de référence choisie : petite, représentative, avec un résultat attendu

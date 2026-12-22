@@ -6,6 +6,7 @@
 - Quels modèles sont autorisés ?
 - Les serveurs MCP sont-ils autorisés, et lesquels ?
 - Les hooks sont-ils autorisés ou restreints ?
+- L'agent Claude est-il autorisé ? Voir [Avant de migrer](0-agent-claude.md).
 
 Si une fonction est désactivée par l'organisation, elle ne se contourne pas : adaptez la migration, ou demandez son activation.
 
@@ -21,7 +22,7 @@ La fiche de référence GitHub classe encore la plupart des personnalisations Je
 
 ## VS Code
 
-VS Code fait tourner plusieurs harnais. **Choisissez Copilot**, pas Local : Local est déprécié et sera supprimé en février 2027.
+VS Code fait tourner plusieurs harnais. Pour suivre ce guide, **choisissez Copilot**, pas Local : Local est déprécié et sera supprimé en février 2027.
 
 1. Mettez à jour VS Code et Copilot.
 2. Choisissez **Copilot** comme cible de session.
@@ -32,7 +33,7 @@ VS Code fait tourner plusieurs harnais. **Choisissez Copilot**, pas Local : Loca
 
 - Les réglages `chat.useClaudeMdFile`, `chat.useClaudeHooks` et `chat.hookFilesLocations`, cités dans beaucoup de tutoriels, concernent le harnais Local. Ils ne pilotent pas le harnais Copilot.
 - L'onglet **Migrations** du même écran sert à passer de Local à Copilot. Il ne convertit pas une configuration Claude Code complète.
-- Le harnais Claude de VS Code lit nativement `CLAUDE.md`, mais il est désactivé quand des réglages Copilot gérés par l'entreprise s'appliquent, sauf autorisation de l'administrateur.
+- Le harnais Claude de VS Code lit nativement `CLAUDE.md`, mais il est désactivé quand des réglages Copilot gérés par l'entreprise s'appliquent, sauf autorisation de l'administrateur : voir [Avant de migrer](0-agent-claude.md).
 
 ## Serveurs MCP
 
