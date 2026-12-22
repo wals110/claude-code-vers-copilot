@@ -20,8 +20,8 @@ La suite du guide s'adresse à ceux qui utilisent l'agent Copilot.
 
 | Claude Code | GitHub Copilot (JetBrains + VS Code) | Effort |
 |---|---|---|
-| `CLAUDE.md` | `.github/copilot-instructions.md` | Faible |
-| `~/.claude/CLAUDE.md` | `~/.copilot/copilot-instructions.md` (VS Code) ; instructions globales dans les réglages du plugin (JetBrains) | Faible |
+| `CLAUDE.md` | `AGENTS.md`, plus un `CLAUDE.md` d'une ligne : `@AGENTS.md` | Faible |
+| `~/.claude/CLAUDE.md` | `~/.copilot/copilot-instructions.md` (VS Code) ; bouton **Global** des réglages Customizations (JetBrains) | Faible |
 | `.claude/rules/*.md` | `.github/instructions/*.instructions.md` | Faible |
 | `.claude/skills/` | `.claude/skills/` est reconnu ; `.github/skills/` est l'emplacement natif | Faible |
 | `~/.claude/skills/` | `~/.copilot/skills/` | Faible |
@@ -34,12 +34,12 @@ La suite du guide s'adresse à ceux qui utilisent l'agent Copilot.
 ## Démarrage rapide
 
 1. **Vérifiez si l'agent Claude est disponible** dans votre IDE : [mode d'emploi](docs/0-agent-claude.md).
-2. **Créez une branche** sur un projet pilote. Ne supprimez rien dans `.claude/`.
+2. **Créez une branche** sur un projet pilote. Ne supprimez rien dans `.claude/` et gardez une copie de `CLAUDE.md`.
 3. **Faites l'inventaire** de l'existant (le script lit seulement, il ne modifie rien) :
    ```bash
    python outils/inventaire.py /chemin/vers/le/projet
    ```
-4. **Migrez les instructions** : partez du [modèle](modeles/.github/copilot-instructions.md).
+4. **Migrez les instructions** : déplacez le contenu de `CLAUDE.md` dans `AGENTS.md` ([méthode](docs/1-instructions.md), [modèle](modeles/AGENTS.md)).
 5. **Migrez un seul skill**, puis testez-le dans les deux IDE.
 6. **Migrez les hooks en dernier**, un par un, avec un test qui doit bloquer et un test qui doit passer.
 7. **Validez** avec la [checklist](docs/5-checklist.md).
@@ -66,7 +66,7 @@ outils/     script d'inventaire (Python standard, sans dépendance)
 tests/      tests du hook d'exemple
 ```
 
-Les modèles sont rangés dans `modeles/` et non à la racine : ils ne s'activent donc pas tant que vous ne les copiez pas dans votre projet.
+Les modèles sont rangés dans `modeles/` : ils n'ont aucun effet sur votre projet tant que vous ne les y copiez pas.
 
 ## Confidentialité
 

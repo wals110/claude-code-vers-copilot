@@ -15,7 +15,10 @@ Présente un tableau : élément | rôle | destination | repris tel quel,
 Puis arrête-toi et attends ma validation.
 
 ÉTAPE 2 - INSTRUCTIONS
-- Crée .github/copilot-instructions.md à partir de CLAUDE.md.
+- Crée AGENTS.md à partir de CLAUDE.md.
+- Prépare CLAUDE.md.nouveau, qui contient une seule ligne : @AGENTS.md
+  Je remplacerai CLAUDE.md moi-même après relecture.
+- Ne crée pas .github/copilot-instructions.md.
 - Garde ma méthodologie et mes règles, sans en inventer.
 - Garde-le court : les procédures en plusieurs étapes deviennent
   des skills.

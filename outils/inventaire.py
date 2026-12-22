@@ -60,7 +60,11 @@ def inventorier(racine):
             note = f"{len(texte.splitlines())} lignes"
             if imports:
                 note += f", {imports} import(s) @ possible(s) à remplacer"
-            ajouter(chemin, ".github/copilot-instructions.md", note)
+            if chemin.name == "CLAUDE.local.md":
+                destination = "à garder hors de Git (lu par JetBrains)"
+            else:
+                destination = "AGENTS.md (CLAUDE.md devient : @AGENTS.md)"
+            ajouter(chemin, destination, note)
 
     for chemin in fichiers(claude / "rules", "**/*.md"):
         ajouter(chemin, f".github/instructions/{chemin.stem}.instructions.md", "ajouter applyTo")

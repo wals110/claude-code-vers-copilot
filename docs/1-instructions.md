@@ -2,16 +2,40 @@
 
 ## Quel fichier choisir ?
 
-| Fichier | VS Code (harnais Copilot) | JetBrains |
-|---|---|---|
-| `.github/copilot-instructions.md` | Oui | Oui |
-| `.github/instructions/*.instructions.md` | Oui | Oui |
-| `AGENTS.md` | Oui | Annoncé en mars 2026, absent du tableau de référence |
-| `CLAUDE.md` | Non | Annoncé en mars 2026, absent du tableau de référence |
+| Fichier | VS Code (agent Copilot) | JetBrains | Claude Code |
+|---|---|---|---|
+| `AGENTS.md` | Oui | Oui, case à cocher | Via `@AGENTS.md` dans `CLAUDE.md` |
+| `CLAUDE.md` | **Non** | Oui, case à cocher | Oui |
+| `.github/copilot-instructions.md` | Oui | Oui | Non |
+| `.github/instructions/*.instructions.md` | Oui | Oui | Non |
 
-**Recommandation : `.github/copilot-instructions.md`.** C'est le seul fichier général documenté dans les deux IDE.
+Dans JetBrains, les cases se trouvent dans **Settings > Tools > GitHub Copilot > Customizations** : « Use AGENTS.md file » et « Use CLAUDE.md file » (qui couvre aussi `CLAUDE.local.md`). Elles ont été constatées dans une version de décembre 2026. Si vous ne les voyez pas, mettez le plugin à jour.
 
-Évitez de dupliquer le même contenu dans `AGENTS.md`, `CLAUDE.md` et `copilot-instructions.md`. Copilot combine les fichiers d'instructions applicables, sans ordre de priorité général entre eux : deux versions qui divergent donnent un comportement imprévisible.
+## Vous n'utilisez que JetBrains ?
+
+Ne convertissez rien : gardez `CLAUDE.md`, vérifiez que sa case est cochée et passez au [test](#vérifier-que-le-fichier-est-lu).
+
+## Vous utilisez JetBrains et VS Code ?
+
+**Recommandation : un seul contenu, dans `AGENTS.md`.**
+
+1. Renommez `CLAUDE.md` en `AGENTS.md` : `git mv CLAUDE.md AGENTS.md`
+2. Créez un nouveau `CLAUDE.md` qui contient une seule ligne :
+
+   ```markdown
+   @AGENTS.md
+   ```
+
+Vous n'avez qu'un fichier à maintenir, et Claude Code ou l'agent Claude continuent de fonctionner.
+
+Points d'attention :
+
+- N'ajoutez pas le même contenu dans `.github/copilot-instructions.md`. Copilot combine les fichiers d'instructions sans ordre de priorité général : deux versions qui divergent donnent un comportement imprévisible.
+- Si JetBrains suit l'import `@AGENTS.md`, les règles peuvent être chargées deux fois. Dans ce cas, décochez « Use CLAUDE.md file ».
+- Ces cases sont des réglages de l'IDE : prévenez vos collègues, elles ne sont peut-être pas cochées chez eux.
+- N'activez les options « nested » (expérimentales) que si vous avez des fichiers d'instructions dans des sous-dossiers.
+
+Si `AGENTS.md` n'est pas pris en compte chez vous, repliez-vous sur `.github/copilot-instructions.md`, documenté dans les deux IDE.
 
 ## Trier avant de copier
 
@@ -19,7 +43,7 @@ Un `CLAUDE.md` mûri pendant des mois mélange souvent quatre choses. Séparez-l
 
 | Contenu | Destination |
 |---|---|
-| Règles valables pour chaque demande (stack, conventions, interdits) | `.github/copilot-instructions.md` |
+| Règles valables pour chaque demande (stack, conventions, interdits) | `AGENTS.md` |
 | Règles propres à certains fichiers (tests, SQL, notebooks) | `.github/instructions/` |
 | Procédures en plusieurs étapes (livrer, relire, analyser un jeu de données) | Un skill par procédure |
 | Contrôles qui ne doivent jamais échouer | Hook, pre-commit ou CI |
@@ -28,7 +52,7 @@ Une instruction oriente le modèle, elle ne le contraint pas. « Ne jamais pouss
 
 ## Ce qu'il faut réécrire
 
-- **Imports `@fichier`** : leur prise en charge est documentée pour Copilot CLI, pas pour les IDE. Copiez le contenu utile, ou faites-en un skill. Un lien Markdown vers un fichier ne garantit pas que son contenu soit envoyé à chaque demande.
+- **Imports `@fichier`** : leur prise en charge est documentée pour Copilot CLI, pas pour les IDE. Dans `AGENTS.md`, copiez le contenu utile, ou faites-en un skill. Un lien Markdown vers un fichier ne garantit pas que son contenu soit envoyé à chaque demande.
 - **Noms d'outils de Claude Code** (`Read`, `Edit`, `Bash`, `Task`…) : décrivez l'action (« lis le fichier », « lance les tests ») plutôt que l'outil.
 - **Commandes propres à Claude Code** (`/compact`, `/clear`, mode plan, etc.) : retirez-les ou remplacez-les par l'équivalent de l'IDE.
 - **Chemins `.claude/...`** : mettez-les à jour si vous déplacez les fichiers.

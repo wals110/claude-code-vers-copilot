@@ -12,7 +12,9 @@
 
 ## Instructions
 
-- [ ] `.github/copilot-instructions.md` créé, court et sans secret
+- [ ] `AGENTS.md` créé, court et sans secret ; `CLAUDE.md` réduit à `@AGENTS.md`
+- [ ] Cases AGENTS.md et CLAUDE.md vérifiées dans JetBrains
+- [ ] Règles chargées une seule fois
 - [ ] Imports `@` remplacés
 - [ ] Noms d'outils et commandes propres à Claude Code retirés
 - [ ] Phrase témoin visible dans JetBrains
@@ -49,7 +51,7 @@
 
 | Symptôme | À vérifier |
 |---|---|
-| Instructions ignorées | Nom exact du fichier, dossier `.github/` à la racine ouverte dans l'IDE, nouvelle session |
+| Instructions ignorées | Nom exact du fichier, présence à la racine ouverte dans l'IDE, cases cochées dans JetBrains, nouvelle session |
 | Skill invisible | `name` différent du dossier, majuscules ou espaces, mauvais emplacement |
 | Skill jamais déclenché | `description` trop vague, `disable-model-invocation: true` |
 | Tous les outils sont bloqués | Le hook plante : testez la commande dans un terminal |

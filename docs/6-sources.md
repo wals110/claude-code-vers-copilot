@@ -31,7 +31,7 @@ Pages consultées le 22 décembre 2026. Certaines ont été lues dans une copie 
 | Sujet | Pourquoi | Que faire |
 |---|---|---|
 | Hooks dans JetBrains | Le changelog et la fiche de référence se contredisent | Tester le blocage |
-| `AGENTS.md` et `CLAUDE.md` dans JetBrains | Annoncés, mais absents du tableau de référence | Préférer `.github/copilot-instructions.md` |
+| `AGENTS.md` et `CLAUDE.md` dans JetBrains | Cases présentes dans les réglages en décembre 2026, mais absentes du tableau de référence GitHub | Vérifier les cases, puis tester avec la phrase témoin |
 | Autorisation de l'agent Claude dans JetBrains | Réglage cité dans un échange public, dont seul un extrait a été lu | Demander à l'administrateur |
 | Permissions de l'agent Claude dans JetBrains | Approbation automatique en juin 2026, état actuel non confirmé | Vérifier dans les réglages |
 | Imports `@` dans les IDE | Documentés pour le CLI seulement | Ne pas s'y fier |

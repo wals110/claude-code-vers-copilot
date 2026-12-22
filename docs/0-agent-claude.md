@@ -6,7 +6,7 @@ Copilot peut faire tourner l'agent Claude lui-même, et pas seulement un modèle
 
 | Choix dans l'IDE | Harnais utilisé | Configuration lue |
 |---|---|---|
-| Agent **Copilot** + modèle Claude | Copilot | `.github/`, voir le reste du guide |
+| Agent **Copilot** + modèle Claude | Copilot | `AGENTS.md` et `.github/` ; JetBrains lit aussi `CLAUDE.md` |
 | Agent **Claude** | Celui d'Anthropic | `CLAUDE.md`, `.claude/rules/`, `.claude/skills/` |
 
 ## Selon l'IDE
@@ -85,7 +85,7 @@ Des projets communautaires redirigent Claude Code vers les modèles de Copilot. 
 | Situation | Que faire |
 |---|---|
 | Agent Claude disponible dans vos deux IDE | Gardez `.claude/`, testez, ne migrez que ce qui manque |
-| Disponible dans VS Code seulement | Gardez `.claude/` et ajoutez les instructions `.github/` pour JetBrains |
+| Disponible dans VS Code seulement | Gardez `.claude/`. JetBrains lit déjà `CLAUDE.md` : voir [Instructions](1-instructions.md) |
 | Indisponible | Suivez le guide en entier |
 
 Suite : [Instructions](1-instructions.md)
